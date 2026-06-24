@@ -1,0 +1,19 @@
+-- 1. Insertar primero algunos cursos de ejemplo
+INSERT INTO cursos (nombre_curso, nivel) VALUES 
+('Matemáticas Avanzadas', 'Secundaria'),
+('Historia Universal', 'Secundaria'),
+('Introducción a la Programación', 'Técnico');
+
+-- 2. Insertar 10 estudiantes de prueba
+-- (Los id_curso corresponden a 1, 2 o 3 según los cursos creados arriba)
+INSERT INTO alumnos (nombre, apellido, edad, id_curso) VALUES
+('Alejandro', 'García', 15, 1),
+('Sofía', 'Martínez', 16, 1),
+('Mateo', 'Rodríguez', 15, 2),
+('Valeria', 'López', 17, 3),
+('Lucas', 'Sánchez', 16, 2),
+('María', 'Pérez', 15, 1),
+('Daniel', 'Gómez', 17, 3),
+('Lucía', 'Fernández', 16, 2),
+('Diego', 'Díaz', 15, 1),
+('Elena', 'Álvarez', 17, 3);
